@@ -5,7 +5,7 @@
 
 - name: "X (Twitter)"
   icon: "x"
-  description: "เน้นลงภาพวาด (อัปเดตน้อย)"
+  description: "ช่องทางติดต่อหลักปัจจุบัน"
   url: "https://x.com/mrkalamplee"
 
 - name: "Bluesky"
@@ -17,16 +17,6 @@
   icon: "patreon"
   description: "สนับสนุนผลงาน"
   url: "https://patreon.com/MrKalamplee"
-
-- name: "Facebook"
-  icon: "facebook"
-  description: "อัปเดตภาพและวิดีโอ"
-  url: "https://www.facebook.com/KokutouTH"
-
-- name: "Instagram"
-  icon: "instagram"
-  description: "Story และภาพวาด (อัปเดตน้อย)"
-  url: "https://www.instagram.com/mrkalamplee/"
 
 - name: "Pixiv"
   icon: "pixiv"
@@ -42,3 +32,13 @@
   icon: "github"
   description: "ผลงานโค้ดด้านอื่น ๆ"
   url: "https://github.com/kalamplee"
+
+- name: "Facebook (Inactive)"
+  icon: "facebook"
+  description: "อัปเดตภาพและวิดีโอ"
+  url: "https://www.facebook.com/KokutouTH"
+
+- name: "Instagram (Inactive)"
+  icon: "instagram"
+  description: "Story และภาพวาด (อัปเดตน้อย)"
+  url: "https://www.instagram.com/mrkalamplee/"
